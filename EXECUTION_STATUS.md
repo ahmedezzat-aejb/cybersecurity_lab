@@ -29,3 +29,5 @@ Note: the first script was used from the local workspace's `work/` folder and is
 ## Safety and scope
 
 All network requests in the first experiment targeted `127.0.0.1` only. SOC events are synthetic fixtures. These exercises do not validate or assess an external system.
+
+| Pentest 02: OWASP Web | Partial local toy simulation | In-memory loopback app demonstrated unsafe vs parameterized SQL, missing vs owner-scoped authorization, raw vs HTML-escaped reflection, and missing vs required synthetic CSRF header. Not DVWA/Juice Shop. | `pentest/02-owasp-top-10/local_lab/results.json` |
