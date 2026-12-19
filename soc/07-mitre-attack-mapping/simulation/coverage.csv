@@ -1,0 +1,4 @@
+scenario,technique_id,technique,test_executed,telemetry_present,detection_observed,coverage
+Office process starts PowerShell (synthetic hunt fixture),T1059.001,PowerShell,No,Synthetic fixture only,Not tested in SIEM,Not tested
+Unexpected local account creation (synthetic event fixture),T1136.001,Create Account: Local Account,No,Synthetic fixture only,Matched by toy offline script only,Simulation only
+Unexpected group member change (synthetic incident fixture),T1098,Account Manipulation,No,Invented timeline event,Not tested in SIEM,Not tested

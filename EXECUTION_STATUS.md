@@ -1,57 +1,48 @@
 # Lab Execution Status
 
-<!-- تعليق عربي: حالات Partial تعني تجربة محلية/اصطناعية فقط، وليست لابًا كاملاً أو نتيجة على هدف حقيقي. -->
+<!-- تعليق عربي: كلمة Simulation تعني بيانات/نظامًا اصطناعيًا، لا تعتبره نتيجة هدف حقيقي. -->
 
-Updated: 2026-12-20  
-Host checked: Windows, Python 3.14, VMware Workstation.  
-Outbound downloads from this environment are blocked.
+Updated: 2026-12-20. Host: Windows, Python 3.14, VMware Workstation. Outbound downloads blocked in this execution environment.
 
-## Project matrix
+## All 20 projects
 
-| Track | Project | Current status | Verified work / blocker |
-|---|---|---|---|
-| Pentest | 01 Recon & Scanning | Partial local simulation | Loopback HTTP checks saved. No VulnHub, Nmap, Gobuster, or Nikto. |
-| Pentest | 02 OWASP web | Partial toy lab | SQLi/XSS/IDOR/CSRF concepts compared in an in-memory Python app; not DVWA/Juice Shop. |
-| Pentest | 03 Burp walkthrough | Partial analogy | Local request replay only; Burp Suite/Intruder not used. |
-| Pentest | 04 Linux privilege escalation | Not run | Kali VM exists but is not a vulnerable target; no safe Linux target booted. |
-| Pentest | 05 Windows privilege escalation | Not run | No Windows target VM available. |
-| Pentest | 06 Active Directory | Not run | No isolated AD domain or authorization lab. |
-| Pentest | 07 Password attacks | Partial defensive demo | One ephemeral synthetic secret; hash cost comparison only, no cracking or Hashcat. |
-| Pentest | 08 Wi-Fi lab | Not run | No explicitly authorized test router/adapter or isolated wireless lab. |
-| Pentest | 09 API pentest | Partial mock API | Loopback mock showed BOLA/mass-assignment patterns; not crAPI/VAmPI. |
-| Pentest | 10 Full report | Limited toy report | Report consolidates local toy findings; no real target, no CVSS score. |
-| SOC | 01 Home SIEM | Not run | No SIEM installed and no Windows/Linux agents collecting lab logs. |
-| SOC | 02 Detection rules | Draft/partial | Ten experimental `.yml` drafts and synthetic event matching. No Sigma validator/backend; rules are not claimed validated. |
-| SOC | 03 Phishing analysis | Synthetic exercise | Invented headers parsed locally; no real message, VirusTotal, or URLScan. |
-| SOC | 04 Malware triage | Not run | No safe public sandbox report/authorized sample supplied; no malware executed. |
-| SOC | 05 Packet analysis | Not run | No licensed training PCAP supplied; no Wireshark/TShark installed. |
-| SOC | 06 IR playbooks | Not completed | Needs current authoritative references and a reviewed playbook deliverable. |
-| SOC | 07 ATT&CK mapping | Not run | No Atomic Red Team/lab telemetry; no tests executed. |
-| SOC | 08 Threat hunting | Synthetic exercise | One matching event from synthetic fixtures; no Sysmon/SIEM data. |
-| SOC | 09 Threat intel report | Not completed | Needs sourced research and dated citations; no campaign report prepared in this run. |
-| SOC | 10 Incident investigation | Synthetic tabletop | Four invented events sorted; not Boss of the SOC data and no root cause established. |
+| Track | # | Project | Status | What is actually evidenced / limitation |
+|---|---:|---|---|---|
+| Pentest | 01 | Recon & Scanning | Simulation | Local loopback HTTP checks; no VulnHub, Nmap, Gobuster, or Nikto. |
+| Pentest | 02 | OWASP Web | Toy simulation | SQLi/XSS/IDOR/CSRF concepts on in-memory Python toy app; not DVWA/Juice Shop. |
+| Pentest | 03 | Burp Walkthrough | Analogy only | Local request replay; Burp Suite/Intruder not used. |
+| Pentest | 04 | Linux Privilege Escalation | Fixture analysis | Synthetic permissions flagged; no Linux filesystem inspected or escalation performed. |
+| Pentest | 05 | Windows Privilege Escalation | Fixture analysis | Synthetic service metadata flagged; no Windows service inspected or escalation performed. |
+| Pentest | 06 | Active Directory Lab | Graph simulation | Fictional privilege relationship path; no domain/BloodHound data. |
+| Pentest | 07 | Password Attacks | Defensive demo | One ephemeral random secret; hash-cost timing only; no cracking/Hashcat. |
+| Pentest | 08 | Wi-Fi Security | Config simulation | Fictional router settings reviewed; no router, adapter, handshake, or network touched. |
+| Pentest | 09 | API Pentest | Mock API simulation | BOLA/mass assignment pattern shown on loopback fictional API; not crAPI/VAmPI. |
+| Pentest | 10 | Full Pentest Report | Limited toy report | Consolidates local toy behavior; no real target, no CVSS score. |
+| SOC | 01 | Home SIEM | Offline mini-parser | Four synthetic records created two toy alerts; no Wazuh/Splunk/Elastic or host agents. |
+| SOC | 02 | Detection Rules | Draft/fixture match | Ten experimental YAML drafts and synthetic event matching; no Sigma validator/SIEM, syntax not certified. |
+| SOC | 03 | Phishing Analysis | Synthetic email | Invented headers parsed; no real email or VirusTotal/URLScan lookup. |
+| SOC | 04 | Malware Triage | Mock report | Invented observations only; no malware sample or real sandbox report analyzed. |
+| SOC | 05 | Packet Analysis | Synthetic PCAP | One locally generated DNS packet parsed; not external PCAP/Wireshark. Raw PCAP intentionally ignored by Git. |
+| SOC | 06 | IR Playbooks | Draft deliverable | Three draft playbooks reference NIST SP 800-61 Rev. 3; no tabletop/organizational review. |
+| SOC | 07 | ATT&CK Mapping | Planning worksheet | Three synthetic scenarios mapped to candidate IDs; tests explicitly not executed. |
+| SOC | 08 | Threat Hunting | Synthetic hunt | One match in synthetic fixtures; no Sysmon/SIEM telemetry. |
+| SOC | 09 | Threat Intel | Public-source brief | Dated APT29 report with MITRE/CISA references; no independent attribution or IOC interaction. |
+| SOC | 10 | Incident Investigation | Synthetic tabletop | Four invented events sorted; not BOTS; no root cause established. |
 
-## Local evidence and reproduction
+## Evidence locations
 
-- Pentest 01: `pentest/01-recon-scanning/evidence/local-loopback-results.json`
-- Pentest 02: `pentest/02-owasp-top-10/local_lab/run_toy_web_lab.py` and `results.json`
-- Pentest 03: `pentest/03-burp-walkthrough/local_lab/`
-- Pentest 07: `pentest/07-password-attacks/local_lab/`
-- Pentest 09: `pentest/09-api-pentest/local_lab/`
-- Pentest 10: `pentest/10-full-pentest-report/report.md`
-- SOC 02: `soc/02-detection-rules/rules/` and synthetic review results
-- SOC 03: `soc/03-phishing-analysis/local_lab/`
-- SOC 08: `soc/08-threat-hunting/local_lab/`
-- SOC 10: `soc/10-incident-investigation/local_lab/`
+- Pentest 01-03, 07, 09-10: their project folders; see each README and `local_lab/` or `evidence/`.
+- Pentest 04-06, 08: `simulation/` directories under each project.
+- SOC 01-05, 07-08, 10: `simulation/` or `local_lab/` directories under each project.
+- SOC 02 rule drafts: `soc/02-detection-rules/rules/`.
+- SOC 06 playbooks: `soc/06-incident-response-playbooks/playbooks/`.
+- SOC 09 report: `soc/09-threat-intel-report/report.md`.
+- VMware/Kali status and safe setup plan: `lab-setup/README.md`.
 
-Run included Python scripts with `python path/to/script.py`. They use synthetic data or loopback-only servers and should not be described as testing an external target.
+## VMware/Kali assessment
 
-## VM observations and safety
+VMware Workstation is installed. Kali Linux 2026.2 VM is configured for 4 GB RAM and NAT; `vmrun list` reported no running VM. Its folder contained `.lck`, `.vmss`, `.vmem` (4 GB), and a dump file. Latest desktop screenshot showed 86% RAM use; C: had about 1 GB free. The Kali VM was not started or changed, its state files were not deleted, and the NAT network was not used for scanning. No separate target VM was found.
 
-VMware Workstation has a Kali Linux 2026.2 VM configured for 4 GB RAM and NAT. `vmrun list` showed no running VM. Its directory had lock/suspend/dump artifacts; the desktop screenshot showed 86% RAM use and very little free space on C:. The Kali VM was not started or changed. Kali is an analyst environment, not a vulnerable target. No separate target VM was located in the searched paths.
+## Real lab requirements
 
-## What is needed for full portfolio claims
-
-An intentionally vulnerable target VM and private host-only/custom VMnet; enough host RAM/disk; a supported, stable VM state/snapshot; permitted training datasets; installed/verified analysis tools; and, for Wi-Fi/AD, dedicated authorized lab assets. Mark a project Complete only after running the named lab, preserving sanitized evidence, applying/remediating where relevant, and documenting retest.
-| SOC 06: IR playbooks | Draft deliverable | Three draft playbooks written from NIST SP 800-61 Rev. 3 reference. No tabletop exercise or organization-specific review. | `soc/06-incident-response-playbooks/playbooks/` |
-| SOC 09: Threat intelligence | Public-source report | Dated APT29 brief with ATT&CK mappings, detection opportunities, source links, and explicit attribution/IOC limitations. No IOC interaction or independent attribution. | `soc/09-threat-intel-report/report.md` |
+To upgrade simulations into real lab results: recover the Kali VM safely through VMware UI after backup/state review; free host disk/RAM; create/confirm a separate intentionally vulnerable target; use a private host-only/custom VMnet (not bridged, and do not scan through NAT); take powered-off snapshots; verify scope and guest addresses; then install/validate tools and record genuine outputs. AD, Wi-Fi, malware, BOTS, and SIEM work additionally need dedicated authorized assets/data. Mark a project Complete only after actual execution, sanitized evidence, remediation or analysis, and retest.

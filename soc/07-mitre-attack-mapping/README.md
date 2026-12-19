@@ -43,3 +43,8 @@ Avoid destructive tests and never run on production/public systems.
 
 ## Reproduction Notes
 [Explain setup, commands/queries, versions, and cleanup steps. Redact secrets.]
+
+## Simulated Coverage Worksheet
+
+<!-- تعليق عربي: الخريطة توضح سيناريوهات افتراضية؛ لم يتم تشغيل Atomic Red Team أو إثبات coverage. -->
+`simulation/coverage.csv` maps three synthetic scenarios to candidate ATT&CK IDs and explicitly marks each test as not executed. This is a planning worksheet, not measured detection coverage.

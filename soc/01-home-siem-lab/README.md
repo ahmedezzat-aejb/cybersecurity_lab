@@ -43,3 +43,8 @@ Use synthetic events and lab hosts; redact personal and network details.
 
 ## Reproduction Notes
 [Explain setup, commands/queries, versions, and cleanup steps. Redact secrets.]
+
+## Offline Mini-SIEM Demonstration
+
+<!-- تعليق عربي: سكربت محلي مع أحداث وهمية، وليس Wazuh/Splunk/Elastic أو سجلات أجهزتك. -->
+`simulation/mini_siem.py` ingested four synthetic Windows/Linux event records and emitted two toy alerts: repeated failed login and new local user. No agents, host logs, or SIEM platform were used.

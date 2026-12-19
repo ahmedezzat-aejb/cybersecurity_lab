@@ -1,0 +1,17 @@
+{
+  "file": "synthetic-dns-query.pcap",
+  "sha256": "f0092b220bcfcab8781ea27ad2a2f590811c652334f89470ac1830732c027da5",
+  "link_type_ethernet": true,
+  "packet_count": 1,
+  "timestamp_utc": "2026-12-20T10:00:00+00:00",
+  "ethertype_hex": "0x800",
+  "ipv4_source": "192.0.2.10",
+  "ipv4_destination": "192.0.2.53",
+  "ip_protocol": 17,
+  "udp_source_port": 53000,
+  "udp_destination_port": 53,
+  "dns_transaction_id": "0x1234",
+  "dns_qname": "www.example.invalid",
+  "dns_qtype": "A",
+  "scope_note": "synthetic documentation-reserved addresses; no network traffic was sent"
+}

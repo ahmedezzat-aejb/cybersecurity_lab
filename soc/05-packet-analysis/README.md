@@ -43,3 +43,8 @@ Do not upload PCAPs or reconnect to sample infrastructure.
 
 ## Reproduction Notes
 [Explain setup, commands/queries, versions, and cleanup steps. Redact secrets.]
+
+## Generated Synthetic DNS PCAP
+
+<!-- تعليق عربي: الملف يُولد محليًا ولا يرسل أي حزم؛ ملف PCAP مستثنى من Git عمدًا. -->
+Run `simulation/generate_and_parse_synthetic_pcap.py` to generate one harmless DNS query packet using documentation-reserved addresses and parse it with Python stdlib. The capture is ignored by `.gitignore`; `simulation/results.json` records its parsed fields/hash. This is not a malware-traffic-analysis.net sample or Wireshark analysis.

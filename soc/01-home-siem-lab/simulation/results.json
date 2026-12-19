@@ -1,0 +1,26 @@
+{
+  "sources": [
+    "synthetic Windows Security JSON",
+    "synthetic Linux auth record"
+  ],
+  "ingested_count": 4,
+  "alert_count": 2,
+  "alerts": [
+    {
+      "rule": "repeated-failed-login-demo",
+      "user": "labuser",
+      "count": 2,
+      "severity": "low (synthetic threshold)"
+    },
+    {
+      "rule": "new-local-user-demo",
+      "user": "new-demo",
+      "timestamp": "2026-12-20T10:01:00Z"
+    }
+  ],
+  "limitations": [
+    "offline script, not Wazuh/Splunk/Elastic",
+    "synthetic fixtures, no agents or host logs",
+    "threshold and mappings are teaching examples"
+  ]
+}
