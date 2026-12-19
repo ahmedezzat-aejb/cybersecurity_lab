@@ -1,0 +1,22 @@
+{
+  "hypothesis": "Office spawning PowerShell warrants investigation",
+  "dataset": "three synthetic events",
+  "query_logic": "process_start AND image=powershell.exe AND parent in Office applications",
+  "result_count": 1,
+  "matches": [
+    {
+      "ts": "2026-12-20T08:01:00Z",
+      "host": "WIN-LAB-01",
+      "user": "labuser",
+      "event": "process_start",
+      "image": "powershell.exe",
+      "parent": "winword.exe"
+    }
+  ],
+  "conclusion": "One synthetic match found; this is a lead, not proof of malicious activity.",
+  "limitations": [
+    "not Sysmon",
+    "no SIEM query executed",
+    "synthetic events only"
+  ]
+}

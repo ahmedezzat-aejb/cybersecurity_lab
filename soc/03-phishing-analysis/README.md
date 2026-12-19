@@ -43,3 +43,8 @@ Do not publish personal email contents or active malicious links.
 
 ## Reproduction Notes
 [Explain setup, commands/queries, versions, and cleanup steps. Redact secrets.]
+
+## Synthetic Header Exercise
+
+<!-- تعليق عربي: هذه رسالة وهمية بنطاق example.invalid؛ لم نحلل بريدًا حقيقيًا أو نرفع بيانات لخدمة خارجية. -->
+Parsed an invented RFC-style message with Python's email parser. The fixture contains `spf=fail`, `dkim=none`, `dmarc=fail`, a Reply-To field, and a defanged `.invalid` URL. See `local_lab/results.json`. These are fixture values, not evidence about a real sender. No VirusTotal or URLScan lookup was performed.

@@ -43,3 +43,8 @@ Do not invent events absent from data or publish raw sensitive records.
 
 ## Reproduction Notes
 [Explain setup, commands/queries, versions, and cleanup steps. Redact secrets.]
+
+## Synthetic Tabletop Timeline
+
+<!-- تعليق عربي: هذه أحداث مصطنعة للتدرب على ترتيب الخط الزمني وليست بيانات BOTS. -->
+Four invented UTC events were sorted into a timeline in `local_lab/results.json`: failed login, successful login, admin-group change, and an endpoint alert. The fixture does not establish compromise or root cause and is not the Boss of the SOC dataset.

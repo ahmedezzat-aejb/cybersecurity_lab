@@ -1,0 +1,20 @@
+{
+  "from": "Example Support <support@example.invalid>",
+  "reply_to": "reply@example.invalid",
+  "subject": "Synthetic training message",
+  "authentication_results": "mx.example.invalid; spf=fail; dkim=none; dmarc=fail",
+  "auth_failures": [
+    "spf=fail",
+    "dkim=none",
+    "dmarc=fail"
+  ],
+  "urls_defanged": [
+    "hxxps://login[.]example[.]invalid"
+  ],
+  "assessment": "Synthetic training fixture has authentication failures and a Reply-To value; these indicators warrant review in a real investigation but prove nothing about a real sender.",
+  "limitations": [
+    "invented headers and domain",
+    "no attachment or external reputation lookup",
+    "not a real phishing email"
+  ]
+}

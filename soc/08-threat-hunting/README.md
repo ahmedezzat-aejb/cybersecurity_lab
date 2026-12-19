@@ -43,3 +43,8 @@ Remove sensitive usernames, hostnames, and IP addresses.
 
 ## Reproduction Notes
 [Explain setup, commands/queries, versions, and cleanup steps. Redact secrets.]
+
+## Synthetic Hunt Exercise
+
+<!-- تعليق عربي: النتيجة من أحداث وهمية داخل السكربت، وليست Sysmon أو تنبيه SIEM. -->
+The offline hypothesis check matched one of three synthetic fixtures: `winword.exe` spawning `powershell.exe`. This is a lead for review, not proof of malicious activity. No Sysmon logs or SIEM query engine were used; see `local_lab/results.json`.
