@@ -1,0 +1,17 @@
+title: Repeated Logon Failure Event
+id: 50340664-55e1-4e69-b67d-435a6112e25a
+status: experimental
+description: Identify individual failed logon events; aggregate thresholding is backend-specific.
+author: Portfolio lab draft
+date: 2026/12/20
+logsource:
+  category: logon
+detection:
+  selection:
+    EventID: 4625
+  condition: selection
+falsepositives:
+  - Legitimate administrative activity
+level: medium
+tags:
+  - attack.credential_access

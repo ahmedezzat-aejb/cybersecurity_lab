@@ -1,0 +1,17 @@
+title: New Service Installation Event
+id: 52520d73-374e-4041-a85a-a49012fee29a
+status: experimental
+description: Detect service installation audit event.
+author: Portfolio lab draft
+date: 2026/12/20
+logsource:
+  category: service_install
+detection:
+  selection:
+    EventID: 7045
+  condition: selection
+falsepositives:
+  - Legitimate administrative activity
+level: medium
+tags:
+  - attack.persistence

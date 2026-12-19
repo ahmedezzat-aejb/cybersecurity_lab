@@ -1,0 +1,17 @@
+title: Windows Security Log Cleared
+id: 471804aa-d1f4-49ee-b171-412adac25732
+status: experimental
+description: Detect security audit log clear event.
+author: Portfolio lab draft
+date: 2026/12/20
+logsource:
+  category: log_cleared
+detection:
+  selection:
+    EventID: 1102
+  condition: selection
+falsepositives:
+  - Legitimate administrative activity
+level: medium
+tags:
+  - attack.defense_evasion

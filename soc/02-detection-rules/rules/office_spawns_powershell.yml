@@ -1,0 +1,21 @@
+title: Office Application Spawning PowerShell
+id: 1357b609-7d90-49c9-b46e-2574d4fa5b6e
+status: experimental
+description: Detect a Microsoft Office process spawning PowerShell.
+author: Portfolio lab draft
+date: 2026/12/20
+logsource:
+  category: process_creation
+detection:
+  selection:
+    Image|endswith: '\powershell.exe'
+    ParentImage|endswith:
+      - '\winword.exe'
+      - '\excel.exe'
+      - '\powerpnt.exe'
+  condition: selection
+falsepositives:
+  - Legitimate administrative activity
+level: medium
+tags:
+  - attack.execution

@@ -1,0 +1,17 @@
+title: Linux Sudo Invocation
+id: d29bbab0-7148-464b-9b22-9b607b74b732
+status: experimental
+description: Example Linux audit event keyword requiring local parser mapping.
+author: Portfolio lab draft
+date: 2026/12/20
+logsource:
+  category: process_creation
+detection:
+  selection:
+    Image|endswith: '/sudo'
+  condition: selection
+falsepositives:
+  - Legitimate administrative activity
+level: medium
+tags:
+  - attack.privilege_escalation

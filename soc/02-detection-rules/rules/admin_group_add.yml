@@ -1,0 +1,18 @@
+title: User Added to Privileged Group
+id: a2e2bb83-a28e-408a-8091-27923aa15b30
+status: experimental
+description: Detect a member added to a privileged group.
+author: Portfolio lab draft
+date: 2026/12/20
+logsource:
+  category: group_add
+detection:
+  selection:
+    EventID: 4728
+    TargetUserName|contains: 'Admin'
+  condition: selection
+falsepositives:
+  - Legitimate administrative activity
+level: medium
+tags:
+  - attack.privilege_escalation

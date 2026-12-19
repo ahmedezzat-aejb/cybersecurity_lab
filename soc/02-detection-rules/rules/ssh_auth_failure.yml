@@ -1,0 +1,17 @@
+title: SSH Authentication Failure
+id: d058530b-e124-4735-8f7e-feb4c955ce5e
+status: experimental
+description: Detect a parsed SSH authentication failure; field mapping is backend-specific.
+author: Portfolio lab draft
+date: 2026/12/20
+logsource:
+  category: authentication
+detection:
+  selection:
+    event_type: 'ssh_auth_failure'
+  condition: selection
+falsepositives:
+  - Legitimate administrative activity
+level: medium
+tags:
+  - attack.credential_access

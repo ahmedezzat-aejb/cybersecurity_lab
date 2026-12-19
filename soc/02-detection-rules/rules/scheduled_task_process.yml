@@ -1,0 +1,17 @@
+title: Scheduled Task Utility Execution
+id: e88bfa82-5c96-4075-957e-3455f4bbc482
+status: experimental
+description: Detect Windows task scheduler command-line utility execution.
+author: Portfolio lab draft
+date: 2026/12/20
+logsource:
+  category: process_creation
+detection:
+  selection:
+    Image|endswith: '\schtasks.exe'
+  condition: selection
+falsepositives:
+  - Legitimate administrative activity
+level: medium
+tags:
+  - attack.persistence

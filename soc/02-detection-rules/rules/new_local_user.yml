@@ -1,0 +1,17 @@
+title: New Local User Account Created
+id: 31e80f66-b16d-4cbe-8e1d-c68d7fe7202e
+status: experimental
+description: Detect local account creation in Windows security events.
+author: Portfolio lab draft
+date: 2026/12/20
+logsource:
+  category: account_creation
+detection:
+  selection:
+    EventID: 4720
+  condition: selection
+falsepositives:
+  - Legitimate administrative activity
+level: medium
+tags:
+  - attack.persistence
