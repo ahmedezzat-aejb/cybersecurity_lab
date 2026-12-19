@@ -43,3 +43,7 @@ Do not publish active links or overstate attribution.
 
 ## Reproduction Notes
 [Explain setup, commands/queries, versions, and cleanup steps. Redact secrets.]
+
+## Completed public-source brief
+
+See `report.md` for a dated APT29 brief based on MITRE ATT&CK and CISA sources. It separates sourced behavior from analyst inference, omits operational IOCs, and does not claim independent attribution or tested detection coverage.

@@ -53,3 +53,5 @@ VMware Workstation has a Kali Linux 2026.2 VM configured for 4 GB RAM and NAT. `
 ## What is needed for full portfolio claims
 
 An intentionally vulnerable target VM and private host-only/custom VMnet; enough host RAM/disk; a supported, stable VM state/snapshot; permitted training datasets; installed/verified analysis tools; and, for Wi-Fi/AD, dedicated authorized lab assets. Mark a project Complete only after running the named lab, preserving sanitized evidence, applying/remediating where relevant, and documenting retest.
+| SOC 06: IR playbooks | Draft deliverable | Three draft playbooks written from NIST SP 800-61 Rev. 3 reference. No tabletop exercise or organization-specific review. | `soc/06-incident-response-playbooks/playbooks/` |
+| SOC 09: Threat intelligence | Public-source report | Dated APT29 brief with ATT&CK mappings, detection opportunities, source links, and explicit attribution/IOC limitations. No IOC interaction or independent attribution. | `soc/09-threat-intel-report/report.md` |

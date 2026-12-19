@@ -43,3 +43,7 @@ Do not imply fictional actions happened in a real organization.
 
 ## Reproduction Notes
 [Explain setup, commands/queries, versions, and cleanup steps. Redact secrets.]
+
+## Draft deliverables
+
+Three playbook drafts are in `playbooks/`; source references are in `references.md`. They follow the current NIST SP 800-61 Rev. 3 framing but have not been reviewed against an organization's policies or exercised in a tabletop. NIST Rev. 3 final was published in April 2025 and supersedes Rev. 2. See the [official NIST publication](https://csrc.nist.gov/pubs/sp/800/61/r3/final).
