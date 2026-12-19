@@ -1,0 +1,63 @@
+{
+  "title": "Ten local security checks",
+  "scope": "toy functions, synthetic fixtures, no network/device targets",
+  "passed": 10,
+  "failed": 0,
+  "checks": [
+    {
+      "test": "01 SQL injection resistance",
+      "result": "PASS",
+      "observation": "Parameterized SQLite query treated the input as data and returned no rows."
+    },
+    {
+      "test": "02 Reflected XSS output encoding",
+      "result": "PASS",
+      "observation": "HTML metacharacters were encoded in the toy output function."
+    },
+    {
+      "test": "03 BOLA/IDOR ownership check",
+      "result": "PASS",
+      "observation": "Wrong synthetic owner was denied; owner was allowed."
+    },
+    {
+      "test": "04 CSRF token enforcement",
+      "result": "PASS",
+      "observation": "Missing token rejected; synthetic token accepted."
+    },
+    {
+      "test": "05 Mass assignment allowlist",
+      "result": "PASS",
+      "observation": "Unexpected role field rejected; role stayed user."
+    },
+    {
+      "test": "06 Synthetic login lockout threshold",
+      "result": "PASS",
+      "observation": "Toy limiter blocked further attempts after five failures; not a real auth service."
+    },
+    {
+      "test": "07 Session cookie flags",
+      "result": "PASS",
+      "observation": "Toy session header contains HttpOnly, Secure, and SameSite."
+    },
+    {
+      "test": "08 Android manifest static review",
+      "result": "PASS",
+      "observation": "Static fixture flagged cleartext traffic and an exported activity without a permission; no Android device/app was tested."
+    },
+    {
+      "test": "09 iPhone/iOS Info.plist static review",
+      "result": "PASS",
+      "observation": "Static fixture flagged ATS arbitrary loads; no iPhone/iOS app or device was tested."
+    },
+    {
+      "test": "10 API authentication gate",
+      "result": "PASS",
+      "observation": "Toy API returned 401 without synthetic token and 200 with it."
+    }
+  ],
+  "limitations": [
+    "not penetration tests against production or training products",
+    "Android/iOS checks are static reviews of inline fixtures, not device tests",
+    "toy controls are pedagogical and not production-ready"
+  ]
+}

@@ -46,3 +46,8 @@ VMware Workstation is installed. Kali Linux 2026.2 VM is configured for 4 GB RAM
 ## Real lab requirements
 
 To upgrade simulations into real lab results: recover the Kali VM safely through VMware UI after backup/state review; free host disk/RAM; create/confirm a separate intentionally vulnerable target; use a private host-only/custom VMnet (not bridged, and do not scan through NAT); take powered-off snapshots; verify scope and guest addresses; then install/validate tools and record genuine outputs. AD, Wi-Fi, malware, BOTS, and SIEM work additionally need dedicated authorized assets/data. Mark a project Complete only after actual execution, sanitized evidence, remediation or analysis, and retest.
+
+## Additional local checks
+
+security-tests/ten-local-security-checks/run_checks.py completed with 10 passed and 0 failed against toy functions and inline mobile configuration fixtures. Android/iOS checks were static-only; no devices or apps were tested.
+

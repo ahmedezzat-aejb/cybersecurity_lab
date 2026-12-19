@@ -46,3 +46,8 @@ All offensive exercises are limited to systems I own or explicitly authorized tr
 
 See [EXECUTION_STATUS.md](EXECUTION_STATUS.md) for experiments actually run and explicit limitations. Projects remain Planned unless their lab evidence is complete.
 
+
+## Additional Security Checks
+
+[Ten local security checks](security-tests/ten-local-security-checks/) (includes static Android and iOS configuration fixtures; no devices tested).
+
