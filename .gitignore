@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+.venv/
+venv/
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Large/private captures and dumps
+*.pcap
+*.pcapng
+*.mem
+*.raw
+*.dump
+# Local lab data
+local-data/
+private-evidence/
