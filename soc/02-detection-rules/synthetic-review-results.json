@@ -1,0 +1,22 @@
+{
+  "dataset": "synthetic fixtures embedded in this script",
+  "rule_count": 10,
+  "matched_rule_count": 10,
+  "matches": {
+    "Repeated authentication failures": 1,
+    "Administrative group membership change": 1,
+    "Encoded PowerShell indicator": 1,
+    "New service creation": 1,
+    "New scheduled task": 1,
+    "Logging disabled": 1,
+    "Remote administration tool observed": 1,
+    "Linux privilege group changed": 1,
+    "Repeated SSH failures": 1,
+    "New local account": 1
+  },
+  "limitations": [
+    "This is not Sigma syntax validation.",
+    "No SIEM backend or live host telemetry was used.",
+    "Synthetic matches do not establish production detection coverage."
+  ]
+}

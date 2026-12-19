@@ -41,3 +41,8 @@ All offensive exercises are limited to systems I own or explicitly authorized tr
 
 ## Contact
 [Add a professional contact method if desired.]
+
+## Execution Status
+
+See [EXECUTION_STATUS.md](EXECUTION_STATUS.md) for experiments actually run and explicit limitations. Projects remain Planned unless their lab evidence is complete.
+

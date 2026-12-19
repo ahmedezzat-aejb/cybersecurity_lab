@@ -43,3 +43,10 @@ Avoid destructive activity and live malware.
 
 ## Reproduction Notes
 [Explain setup, commands/queries, versions, and cleanup steps. Redact secrets.]
+
+## Executed Offline Exercise (2026-12-20)
+
+<!-- تعليق عربي: هذه مطابقة أحداث اصطناعية بكود Python، وليست قواعد Sigma معتمدة أو SIEM alerts. -->
+Ran `synthetic_event_review.py` against ten synthetic fixture events. Result: 10 of 10 simple event labels matched their corresponding review pattern. The output is `synthetic-review-results.json`.
+
+This confirms only that the script matched its own synthetic fixtures. It does not validate Sigma syntax, use a SIEM, read Windows/Linux logs, measure false positives, or establish operational detection coverage. No live host events were generated or collected.
