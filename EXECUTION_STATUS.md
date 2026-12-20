@@ -51,3 +51,7 @@ To upgrade simulations into real lab results: recover the Kali VM safely through
 
 security-tests/ten-local-security-checks/run_checks.py completed with 10 passed and 0 failed against toy functions and inline mobile configuration fixtures. Android/iOS checks were static-only; no devices or apps were tested.
 
+
+## AI security and banking defense projects
+
+Six project briefs were added under `ai-security/` and `bank-ai-defense/`. They are planned local mock/tabletop projects; no ChatGPT, Claude, Gemini, bank, payment system, customer data, or third-party endpoint was accessed.

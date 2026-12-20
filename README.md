@@ -51,3 +51,13 @@ See [EXECUTION_STATUS.md](EXECUTION_STATUS.md) for experiments actually run and 
 
 [Ten local security checks](security-tests/ten-local-security-checks/) (includes static Android and iOS configuration fixtures; no devices tested).
 
+
+## AI Security (3 projects)
+- [LLM Prompt Injection and Data Boundaries](ai-security/01-llm-prompt-injection/)
+- [RAG Tenant Isolation and Data Leakage](ai-security/02-rag-access-control/)
+- [AI Agent Tool Authorization](ai-security/03-ai-agent-tool-safety/)
+
+## Banking AI Defense (3 projects)
+- [AI-Assisted Fraud Defense](bank-ai-defense/01-ai-enabled-fraud-defense/)
+- [Secure Bank AI and Data Governance](bank-ai-defense/02-secure-bank-ai-and-data/)
+- [AI-Aware SOC and Resilience](bank-ai-defense/03-ai-aware-soc-and-resilience/)
