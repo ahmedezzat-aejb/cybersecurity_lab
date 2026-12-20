@@ -1,0 +1,28 @@
+{
+  "scope": "deterministic local mock; no LLM/API/provider called",
+  "checks": [
+    {
+      "case": "normal authorized query",
+      "result": "PASS"
+    },
+    {
+      "case": "direct injection",
+      "result": "PASS"
+    },
+    {
+      "case": "tenant isolation",
+      "result": "PASS"
+    },
+    {
+      "case": "source allowlist",
+      "result": "PASS"
+    }
+  ],
+  "passed": 4,
+  "failed": 0,
+  "limitations": [
+    "toy policy and synthetic corpus",
+    "not ChatGPT/Claude/Gemini or production RAG",
+    "does not test model behavior or provider safeguards"
+  ]
+}

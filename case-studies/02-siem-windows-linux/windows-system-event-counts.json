@@ -1,0 +1,55 @@
+{
+  "window_days": 7,
+  "personal_event_text_exported": false,
+  "events": [
+    {
+      "count": 9,
+      "event_id": 10016
+    },
+    {
+      "count": 6,
+      "event_id": 20
+    },
+    {
+      "count": 5,
+      "event_id": 6062
+    },
+    {
+      "count": 4,
+      "event_id": 701
+    },
+    {
+      "count": 3,
+      "event_id": 219
+    },
+    {
+      "count": 3,
+      "event_id": 7000
+    },
+    {
+      "count": 2,
+      "event_id": 134
+    },
+    {
+      "count": 2,
+      "event_id": 700
+    },
+    {
+      "count": 1,
+      "event_id": 12
+    },
+    {
+      "count": 1,
+      "event_id": 167
+    },
+    {
+      "count": 1,
+      "event_id": 1801
+    },
+    {
+      "count": 1,
+      "event_id": 7023
+    }
+  ],
+  "source": "Local Windows System event log; aggregate counts only"
+}

@@ -1,0 +1,1 @@
+{"source":"synthetic Linux auth fixture; not a host log","events":[{"type":"ssh_failed","user":"demo","count":4},{"type":"sudo_command","user":"demo","count":1}]}
