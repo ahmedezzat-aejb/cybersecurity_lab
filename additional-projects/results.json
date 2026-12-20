@@ -1,0 +1,111 @@
+{
+  "scope": "synthetic, static, or loopback-only exercises; no external targets/services/devices",
+  "passed": 20,
+  "failed": 0,
+  "results": [
+    {
+      "project": "Cloud Security",
+      "result": "PASS",
+      "observation": "Synthetic public-storage and wildcard-IAM flags identified."
+    },
+    {
+      "project": "Container Security",
+      "result": "PASS",
+      "observation": "Synthetic Dockerfile missing USER and using floating latest tag flagged."
+    },
+    {
+      "project": "Secure Code Review",
+      "result": "PASS",
+      "observation": "Parameterized query kept tautology payload as data in SQLite toy."
+    },
+    {
+      "project": "CI/CD Security",
+      "result": "PASS",
+      "observation": "Synthetic workflow broad write permission flagged."
+    },
+    {
+      "project": "OAuth/OIDC",
+      "result": "PASS",
+      "observation": "Mock callback rejected unregistered redirect and missing state."
+    },
+    {
+      "project": "Kubernetes",
+      "result": "PASS",
+      "observation": "Synthetic privileged container and hostPath flags identified."
+    },
+    {
+      "project": "TLS Review",
+      "result": "PASS",
+      "observation": "Mock TLS 1.0 setting flagged; no network scan performed."
+    },
+    {
+      "project": "Mobile Static Review",
+      "result": "PASS",
+      "observation": "Mock Android cleartext/exported component and iOS arbitrary ATS load flagged."
+    },
+    {
+      "project": "Windows Event Detection",
+      "result": "PASS",
+      "observation": "Two synthetic privilege/account events matched toy detector."
+    },
+    {
+      "project": "Cloud Log Hunting",
+      "result": "PASS",
+      "observation": "One fictional unusual console-login event matched a hunt hypothesis."
+    },
+    {
+      "project": "Detection Engineering",
+      "result": "PASS",
+      "observation": "Synthetic positive case alerted and negative case did not alert."
+    },
+    {
+      "project": "Asset Inventory",
+      "result": "PASS",
+      "observation": "Scope restricted to loopback label; no subnet discovery performed."
+    },
+    {
+      "project": "Backup Recovery",
+      "result": "PASS",
+      "observation": "Temporary synthetic file restored and SHA-256 verified."
+    },
+    {
+      "project": "Insider Risk",
+      "result": "PASS",
+      "observation": "Fictional sequence reviewed; human validation and privacy review required."
+    },
+    {
+      "project": "Vulnerability Management",
+      "result": "PASS",
+      "observation": "Synthetic findings ranked by severity and exposure; no scanner used."
+    },
+    {
+      "project": "SOC Metrics",
+      "result": "PASS",
+      "observation": "Synthetic incident timestamps used to compute response intervals."
+    },
+    {
+      "project": "AI Data Leakage",
+      "result": "PASS",
+      "observation": "Mock output canary scan detected synthetic secret marker."
+    },
+    {
+      "project": "RAG Poisoning Defense",
+      "result": "PASS",
+      "observation": "Mock retrieval marked untrusted instruction and retained source attribution."
+    },
+    {
+      "project": "Model Supply Chain",
+      "result": "PASS",
+      "observation": "Synthetic inventory entries missing provenance/license flagged."
+    },
+    {
+      "project": "AI Incident Tabletop",
+      "result": "PASS",
+      "observation": "Fictional AI data-exposure scenario produced containment/escalation checklist."
+    }
+  ],
+  "limitations": [
+    "these are demonstrations, not audits or penetration tests of real services",
+    "Docker, Kubernetes, cloud provider, TLS endpoint, and mobile devices were not accessed"
+  ]
+}

@@ -55,3 +55,7 @@ security-tests/ten-local-security-checks/run_checks.py completed with 10 passed 
 ## AI security and banking defense projects
 
 Six project briefs were added under `ai-security/` and `bank-ai-defense/`. They are planned local mock/tabletop projects; no ChatGPT, Claude, Gemini, bank, payment system, customer data, or third-party endpoint was accessed.
+
+## Additional 20 project ideas
+Twenty additional project folders and one synthetic runner were added under dditional-projects/. The runner reports local fixture checks only; it did not access cloud providers, banks, Kubernetes, mobile devices, or external TLS services.
+

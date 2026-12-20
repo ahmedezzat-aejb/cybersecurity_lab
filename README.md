@@ -61,3 +61,7 @@ See [EXECUTION_STATUS.md](EXECUTION_STATUS.md) for experiments actually run and 
 - [AI-Assisted Fraud Defense](bank-ai-defense/01-ai-enabled-fraud-defense/)
 - [Secure Bank AI and Data Governance](bank-ai-defense/02-secure-bank-ai-and-data/)
 - [AI-Aware SOC and Resilience](bank-ai-defense/03-ai-aware-soc-and-resilience/)
+
+## Additional Portfolio Ideas (20)
+See [additional-projects](additional-projects/) for 20 project briefs. Their local synthetic exercise summary is in [results.json](additional-projects/results.json).
+
