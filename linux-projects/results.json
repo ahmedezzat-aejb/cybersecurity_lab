@@ -1,0 +1,37 @@
+{
+  "scope": "synthetic Linux configuration/log/graph fixtures only; no real Linux host inspected; no privilege escalation executed",
+  "passed": 5,
+  "failed": 0,
+  "checks": [
+    {
+      "project": "SSH hardening",
+      "result": "PASS",
+      "observation": "PermitRootLogin yes and PasswordAuthentication yes flagged; hardened fixture sets both to no."
+    },
+    {
+      "project": "Sudo/SUID review",
+      "result": "PASS",
+      "observation": "Broad NOPASSWD and unusual synthetic SUID path flagged."
+    },
+    {
+      "project": "Cron permissions",
+      "result": "PASS",
+      "observation": "Root cron task pointing to group-writable synthetic script flagged."
+    },
+    {
+      "project": "Auth log hunt",
+      "result": "PASS",
+      "observation": "Two synthetic SSH failures then a success identified."
+    },
+    {
+      "project": "Privilege path",
+      "result": "PASS",
+      "observation": "Synthetic chain from broad sudo to root cron writable script mapped; no escalation run."
+    }
+  ],
+  "limitations": [
+    "not Kali or Linux VM output",
+    "validate ownership and distro context in a real authorized lab",
+    "no exploit was run"
+  ]
+}
