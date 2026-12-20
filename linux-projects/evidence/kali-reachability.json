@@ -1,0 +1,34 @@
+{
+  "scope": "Kali VM only; user-owned guest",
+  "date": "2026-12-20",
+  "vmware_tools": "running",
+  "network": "NAT",
+  "target": "192.168.91.128",
+  "checks": [
+    {
+      "result": "closed or filtered",
+      "port": 22
+    },
+    {
+      "result": "closed or filtered",
+      "port": 80
+    },
+    {
+      "result": "closed or filtered",
+      "port": 443
+    },
+    {
+      "result": "closed or filtered",
+      "port": 3000
+    },
+    {
+      "result": "closed or filtered",
+      "port": 8080
+    }
+  ],
+  "limitations": [
+    "No other host was probed",
+    "No guest shell credentials were available to run commands inside Kali",
+    "No vulnerable target VM or application is attached"
+  ]
+}
