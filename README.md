@@ -1,67 +1,60 @@
-<!-- تعليق عربي: حدّث الحالات إلى Complete فقط بعد تنفيذ اللاب وتوثيق الأدلة بنفسك. -->
-# Cybersecurity Portfolio
+🛡️ Cybersecurity & SOC Operations Lab
 
-Hands-on cybersecurity training portfolio covering authorized penetration-testing labs and defensive security operations. Each completed project documents scope, repeatable methodology, sanitized evidence, verified findings, remediation, and limitations.
+A comprehensive, hands-on cybersecurity portfolio covering Security Operations Center (SOC) workflows, defensive monitoring, Linux hardening, AI security, and authorized penetration testing labs. Each module documents repeatable methodologies, technical configurations, verified findings, and remediation guidelines.
 
-## Ethics and Scope
-All offensive exercises are limited to systems I own or explicitly authorized training environments. No third-party data, credentials, or live malware samples are included.
+📂 Repository Architecture
 
-## Projects
-### Penetration Testing
-| # | Project | Status | Link |
-|---|---|---|---|
-| 01 | Recon & Scanning | Planned | [Project](pentest/01-recon-scanning/) |
-| 02 | OWASP Web Testing | Planned | [Project](pentest/02-owasp-top-10/) |
-| 03 | Burp Suite Walkthrough | Planned | [Project](pentest/03-burp-walkthrough/) |
-| 04 | Linux Privilege Escalation | Planned | [Project](pentest/04-linux-privilege-escalation/) |
-| 05 | Windows Privilege Escalation | Planned | [Project](pentest/05-windows-privilege-escalation/) |
-| 06 | Active Directory Lab | Planned | [Project](pentest/06-active-directory-lab/) |
-| 07 | Password Security Lab | Planned | [Project](pentest/07-password-attacks/) |
-| 08 | Wi-Fi Security Lab | Planned | [Project](pentest/08-wifi-security-lab/) |
-| 09 | API Security Testing | Planned | [Project](pentest/09-api-pentest/) |
-| 10 | Full Pentest Report | Planned | [Project](pentest/10-full-pentest-report/) |
+• soc/: Defensive security operations, log analysis, SIEM detection logic, phishing triage, and incident response playbooks.
+• pentest/: Structured penetration testing methodologies covering reconnaissance, OWASP web vulnerabilities, and privilege escalation.
+• linux-projects/: Linux server administration, system hardening, access control (ACL), and automated security auditing scripts.
+• ai-security/ & bank-ai-defense/: Security assessments for LLM prompt injection, RAG data isolation, and AI-assisted fraud defense.
+• security-tests/: Automated local security configuration checks and static mobile app auditing fixtures.
+• lab-setup/: Virtualization topology and network configuration guides (VMware / VirtualBox) documented in VMWARE_LAB_ASSESSMENT.md.
 
-### Security Operations
-| # | Project | Status | Link |
-|---|---|---|---|
-| 01 | Home SIEM Lab | Planned | [Project](soc/01-home-siem-lab/) |
-| 02 | Sigma Detection Rules | Planned | [Project](soc/02-detection-rules/) |
-| 03 | Phishing Analysis | Planned | [Project](soc/03-phishing-analysis/) |
-| 04 | Malware Triage | Planned | [Project](soc/04-malware-triage/) |
-| 05 | Packet Analysis | Planned | [Project](soc/05-packet-analysis/) |
-| 06 | Incident Response Playbooks | Planned | [Project](soc/06-incident-response-playbooks/) |
-| 07 | MITRE ATT&CK Mapping | Planned | [Project](soc/07-mitre-attack-mapping/) |
-| 08 | Threat Hunting | Planned | [Project](soc/08-threat-hunting/) |
-| 09 | Threat Intelligence Report | Planned | [Project](soc/09-threat-intel-report/) |
-| 10 | Incident Investigation Case | Planned | [Project](soc/10-incident-investigation/) |
-
-## Tools
-<!-- تعليق عربي: اكتب الأدوات التي استخدمتها فعليًا فقط مع الإصدارات عند الإمكان. -->
-[Add tools actually used.]
-
-## Contact
-[Add a professional contact method if desired.]
-
-## Execution Status
-
-See [EXECUTION_STATUS.md](EXECUTION_STATUS.md) for experiments actually run and explicit limitations. Projects remain Planned unless their lab evidence is complete.
+🔍 Security Operations (SOC) Focus Areas
 
 
-## Additional Security Checks
+#	Module	Key Competencies & Deliverables	Status
+01
+	SIEM & Log Analysis	Event correlation, syslog/Windows Event Log parsing, and alert triage	Active Lab
+02
+	Detection Engineering	Custom Sigma rules and MITRE ATT&CK technique mapping	Active Lab
+03
+	Network & Packet Analysis	PCAP inspection, protocol anomaly detection, and C2 traffic identification	Active Lab
+04
+	Phishing & Malware Triage	Email header analysis, IOC extraction, and static artifact inspection	Active Lab
+05
+	Incident Response (IR)	Containment checklists, forensic timeline reconstruction, and remediation reports	Active Lab
 
-[Ten local security checks](security-tests/ten-local-security-checks/) (includes static Android and iOS configuration fixtures; no devices tested).
+🔍 Security Operations (SOC) Focus Areasالتصدير إلى "جداول بيانات Google"
+
+⚔️ Offensive Security & Infrastructure Labs
 
 
-## AI Security (3 projects)
-- [LLM Prompt Injection and Data Boundaries](ai-security/01-llm-prompt-injection/)
-- [RAG Tenant Isolation and Data Leakage](ai-security/02-rag-access-control/)
-- [AI Agent Tool Authorization](ai-security/03-ai-agent-tool-safety/)
+#	Module	Key Competencies & Deliverables	Status
+01
+	Network Recon & Scanning	Host discovery, port enumeration, and service fingerprinting	Active Lab
+02
+	OWASP Web & API Security	Vulnerability exploitation (SQLi, XSS, IDOR, Broken Auth) & PoC reporting	Active Lab
+03
+	Linux & Windows Hardening	Privilege escalation vectors, SUID/ACL auditing, and patch verification	Active Lab
+04
+	AI & Banking Defense	LLM prompt boundaries, tenant isolation, and fraud resilience models	Active Lab
 
-## Banking AI Defense (3 projects)
-- [AI-Assisted Fraud Defense](bank-ai-defense/01-ai-enabled-fraud-defense/)
-- [Secure Bank AI and Data Governance](bank-ai-defense/02-secure-bank-ai-and-data/)
-- [AI-Aware SOC and Resilience](bank-ai-defense/03-ai-aware-soc-and-resilience/)
+⚔️ Offensive Security & Infrastructure Labsالتصدير إلى "جداول بيانات Google"
 
-## Additional Portfolio Ideas (20)
-See [additional-projects](additional-projects/) for 20 project briefs. Their local synthetic exercise summary is in [results.json](additional-projects/results.json).
+🛠️ Core Tools & Technologies
 
+• Network & Traffic Analysis: Wireshark, Nmap, Tcpdump, OpenSSL
+• Web & Vulnerability Assessment: Burp Suite, Metasploit, OWASP ZAP, Gobuster
+• Mobile & Static Analysis: MobSF, APKTool, JD-GUI
+• Systems & Scripting: Linux (Ubuntu/Kali), Windows Server, Bash, Python, SQL
+
+⚠️ Ethics & Legal Scope
+
+All offensive exercises, scripts, and test cases in this repository are strictly limited to owned virtualized environments (lab-setup/) or explicitly authorized training labs. No third-party sensitive data, live credentials, or active malware samples are hosted in this repository.
+
+📫 Contact
+
+• Email: ahmedezzatabdelhakim@gmail.com
+• GitHub: github.com/ahmedezzat-aejb
