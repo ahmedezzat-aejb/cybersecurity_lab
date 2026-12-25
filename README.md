@@ -26,7 +26,7 @@ A comprehensive, hands-on cybersecurity portfolio covering Security Operations C
 05
 	Incident Response (IR)	Containment checklists, forensic timeline reconstruction, and remediation reports	Active Lab
 
-🔍 Security Operations (SOC) Focus Areasالتصدير إلى "جداول بيانات Google"
+🔍 Security Operations (SOC) Focus Areas
 
 ⚔️ Offensive Security & Infrastructure Labs
 
@@ -41,7 +41,8 @@ A comprehensive, hands-on cybersecurity portfolio covering Security Operations C
 04
 	AI & Banking Defense	LLM prompt boundaries, tenant isolation, and fraud resilience models	Active Lab
 
-⚔️ Offensive Security & Infrastructure Labsالتصدير إلى "جداول بيانات Google"
+⚔️ Offensive Security & Infrastructure Labs
+
 
 🛠️ Core Tools & Technologies
 
